@@ -1,0 +1,17 @@
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+# Añade las reglas de docstrings (D) a las que Ruff ya trae por defecto
+extend-select = ["D"]
+
+[tool.ruff.lint.pydocstyle]
+# Usa las normas de la guía de estilo de Google
+convention = "google"
+
+[tool.interrogate]
+# Porcentaje mínimo de elementos con docstring; por debajo, el comando falla
+fail-under = 100
+# Muestra una tabla con el resumen por archivo
+verbose = 1
